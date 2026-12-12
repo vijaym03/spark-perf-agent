@@ -9,3 +9,8 @@ wheels/
 # Virtual environments
 .venv
 spark-events/
+
+# Secrets and editor files
+.env
+.idea/
+.DS_Store
